@@ -11,7 +11,7 @@ class CourseServiceTest {
 
     @Test
     void shouldReturnThreeCourses() {
-        assertEquals(10, service.getCourseCount());
+        assertEquals(3, service.getCourseCount());
     }
 
     @Test
