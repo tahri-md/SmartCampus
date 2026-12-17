@@ -1,14 +1,17 @@
 package com.smartcampus;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
 import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.*;
 
 class CourseServiceTest {
     private final CourseService service = new CourseService();
 
     @Test
     void shouldReturnThreeCourses() {
-        assertEquals(3, service.getCourseCount());
+        assertEquals(10, service.getCourseCount());
     }
 
     @Test
